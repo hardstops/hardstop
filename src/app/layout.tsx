@@ -28,19 +28,19 @@ export const metadata: Metadata = {
   metadataBase: new URL(
     process.env.NEXT_PUBLIC_SITE_URL ?? "https://hardstop.fun"
   ),
-  title: "Hardstop — On-Chain Guardrail Vault for AI Stock Traders",
+  title: "HardStop — On-Chain Guardrail Vault for AI Stock Traders",
   description:
     "An AI trader with a hardstop it cannot break. Live non-custodial guardrail vault on Robinhood Chain (4663) enforcing trade caps, slippage limits, stock allowlists, and an owner kill switch.",
   openGraph: {
     type: "website",
-    title: "Hardstop — On-Chain Guardrail Vault for AI Stock Traders",
+    title: "HardStop — On-Chain Guardrail Vault for AI Stock Traders",
     description:
       "Live non-custodial HardstopVault on Robinhood Chain (4663). Test an AI stock trader against immutable on-chain trade caps, slippage guards, allowlists, and instant owner exit.",
-    siteName: "Hardstop",
+    siteName: "HardStop",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hardstop — On-Chain Guardrail Vault on Robinhood Chain (4663)",
+    title: "HardStop — On-Chain Guardrail Vault on Robinhood Chain (4663)",
     description:
       "An AI trader with a hardstop it cannot break. Immutable on-chain stop-loss and trade guardrails on Robinhood Chain (4663).",
   },
