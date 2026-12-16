@@ -173,6 +173,16 @@ export function IndexDrawer({
                 <ArrowUpRight className="h-3.5 w-3.5" />
               </a>
               <a
+                href="https://github.com/hardstops/hardstop"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cursor="↗"
+                className="flex items-center justify-between border border-[var(--rule-dark)] px-2.5 py-2 text-[var(--ink-bunker)] hover:border-[var(--ink-bunker)] transition-colors"
+              >
+                <span>GitHub</span>
+                <ArrowUpRight className="h-3.5 w-3.5" />
+              </a>
+              <a
                 href={`${BLOCKSCOUT_URL}/address/${HARDSTOP_VAULT_ADDRESS}`}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -190,6 +200,16 @@ export function IndexDrawer({
                 className="flex items-center justify-between border border-[var(--rule-dark)] px-2.5 py-2 text-[var(--ink-bunker)] hover:border-[var(--ink-bunker)] transition-colors"
               >
                 <span>/api/policy.json</span>
+                <ArrowUpRight className="h-3.5 w-3.5" />
+              </a>
+              <a
+                href="/api/mcp"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-cursor="↗"
+                className="flex items-center justify-between border border-[var(--rule-dark)] px-2.5 py-2 text-[var(--ink-bunker)] hover:border-[var(--ink-bunker)] transition-colors"
+              >
+                <span>/api/mcp</span>
                 <ArrowUpRight className="h-3.5 w-3.5" />
               </a>
             </div>

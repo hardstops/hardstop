@@ -46,6 +46,17 @@ export function ArchitecturalFooter() {
               <span>X @HARDSTOPFUN</span>
               <ArrowUpRight className="h-3.5 w-3.5" />
             </a>
+            <span>·</span>
+            <a
+              href="https://github.com/hardstops/hardstop"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-cursor="↗"
+              className="inline-flex items-center gap-1 text-[var(--ink-concrete)] hover:text-[var(--signal-red)] transition-colors"
+            >
+              <span>GITHUB</span>
+              <ArrowUpRight className="h-3.5 w-3.5" />
+            </a>
           </div>
 
           <div className="md:text-right text-[var(--ink-concrete-muted)]">
