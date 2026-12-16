@@ -1,0 +1,231 @@
+@import "tailwindcss";
+
+:root {
+  /* Harmonized uniform overcast concrete sky tone matched to public/plates/ */
+  --bg-concrete: #D1D2D0;
+  --bg-concrete-light: #D8D9D7;
+  --bg-bunker: #141517;
+  --bg-bunker-elevated: #1B1D21;
+  --ink-concrete: #141517;
+  --ink-concrete-muted: rgba(20, 21, 23, 0.58);
+  --ink-bunker: #F4F4F5;
+  --ink-bunker-muted: #8B92A0;
+  --rule-light: rgba(20, 21, 23, 0.16);
+  --rule-dark: rgba(244, 244, 245, 0.14);
+  --signal-red: #FF2A3D;
+  --signal-emerald: #10B981;
+  --signal-amber: #F59E0B;
+
+  /* Compatibility aliases for bunker console controls */
+  --bg-canvas: #141517;
+  --bg-surface: #1B1D21;
+  --bg-surface-hover: #22252B;
+  --border-hairline: rgba(244, 244, 245, 0.14);
+  --border-strong: rgba(244, 244, 245, 0.28);
+  --ink-primary: #F4F4F5;
+  --ink-secondary: #8B92A0;
+  --ink-dim: #666D7A;
+  --status-block: #FF2A3D;
+  --status-pass: #10B981;
+  --status-warn: #F59E0B;
+}
+
+@theme inline {
+  --color-concrete: var(--bg-concrete);
+  --color-concrete-light: var(--bg-concrete-light);
+  --color-bunker: var(--bg-bunker);
+  --color-bunker-elevated: var(--bg-bunker-elevated);
+  --color-signal-red: var(--signal-red);
+  --color-signal-emerald: var(--signal-emerald);
+  --color-signal-amber: var(--signal-amber);
+  --font-display: var(--font-display), "Unbounded", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-sans), "Funnel Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono), "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--bg-concrete);
+  color: var(--ink-concrete);
+  scroll-behavior: smooth;
+  scroll-padding-top: 56px;
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--bg-concrete);
+  color: var(--ink-concrete);
+  font-family: var(--font-sans), "Funnel Sans", ui-sans-serif, system-ui, sans-serif;
+  margin: 0;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.font-display {
+  font-family: var(--font-display), "Unbounded", ui-sans-serif, system-ui, sans-serif;
+}
+
+.tabular,
+.font-mono,
+code,
+pre,
+td,
+th {
+  font-variant-numeric: tabular-nums;
+}
+
+:focus-visible {
+  outline: 2px solid var(--signal-red);
+  outline-offset: 2px;
+}
+
+/* Monumental stepped brutalist hero lockup — edge-to-edge sweep */
+.hero-lockup {
+  font-family: var(--font-display), "Unbounded", ui-sans-serif, sans-serif;
+  font-weight: 800;
+  font-size: clamp(1.85rem, 7.1vw, 7.4rem);
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  text-transform: uppercase;
+  color: var(--signal-red);
+}
+
+/* Full-bleed 100vw 3-line vertical architectural hairline guide system */
+.arch-guides {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+}
+
+.arch-guide-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.arch-divider-left,
+.arch-divider-middle,
+.arch-divider-right {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  transition: background-color 220ms ease;
+}
+
+.arch-divider-left {
+  left: 16px;
+}
+
+.arch-divider-middle {
+  left: 50%;
+  transform: translateX(-0.5px);
+}
+
+.arch-divider-right {
+  right: 16px;
+}
+
+@media (min-width: 768px) {
+  .arch-divider-left {
+    left: 20px;
+  }
+  .arch-divider-right {
+    right: 20px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .arch-divider-left {
+    left: 24px;
+  }
+  .arch-divider-right {
+    right: 24px;
+  }
+}
+
+/* Crisp sharp institutional range sliders (concrete & bunker variants) */
+input[type="range"].hs-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 18px;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"].hs-range::-webkit-slider-runnable-track {
+  height: 2px;
+  background: rgba(20, 21, 23, 0.24);
+  border-radius: 0;
+}
+
+input[type="range"].hs-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 10px;
+  height: 16px;
+  margin-top: -7px;
+  background: var(--ink-concrete);
+  border: 1px solid var(--bg-concrete);
+  border-radius: 0;
+}
+
+input[type="range"].hs-range::-moz-range-track {
+  height: 2px;
+  background: rgba(20, 21, 23, 0.24);
+  border-radius: 0;
+}
+
+input[type="range"].hs-range::-moz-range-thumb {
+  width: 10px;
+  height: 16px;
+  background: var(--ink-concrete);
+  border: 1px solid var(--bg-concrete);
+  border-radius: 0;
+}
+
+input[type="range"].hs-range-dark::-webkit-slider-runnable-track {
+  background: rgba(244, 244, 245, 0.24);
+}
+
+input[type="range"].hs-range-dark::-webkit-slider-thumb {
+  background: var(--ink-bunker);
+  border-color: var(--bg-bunker);
+}
+
+input[type="range"].hs-range-dark::-moz-range-track {
+  background: rgba(244, 244, 245, 0.24);
+}
+
+input[type="range"].hs-range-dark::-moz-range-thumb {
+  background: var(--ink-bunker);
+  border-color: var(--bg-bunker);
+}
+
+/* Reduced motion safeguard */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Minimal brutalist scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-bunker);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #3A3E47;
+  border-radius: 0;
+}
